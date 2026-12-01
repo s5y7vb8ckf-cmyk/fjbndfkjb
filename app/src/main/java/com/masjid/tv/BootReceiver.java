@@ -1,0 +1,2 @@
+package com.masjid.tv;
+public class BootReceiver extends android.content.BroadcastReceiver {public void onReceive(android.content.Context c,android.content.Intent i){if(android.content.Intent.ACTION_BOOT_COMPLETED.equals(i.getAction())&&c.getSharedPreferences("masjid",0).getBoolean("boot",false)){try{android.content.Intent a=new android.content.Intent(c,MainActivity.class);a.addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK);c.startActivity(a);}catch(Exception ignored){}}}}

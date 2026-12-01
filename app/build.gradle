@@ -1,0 +1,10 @@
+plugins { id 'com.android.application' }
+android { namespace 'com.masjid.tv'; compileSdk 35
+ defaultConfig { applicationId 'com.masjid.tv'; minSdk 23; targetSdk 32; versionCode 4; versionName '3.1' }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies { implementation 'com.google.zxing:core:3.5.3' }
